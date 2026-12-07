@@ -58,7 +58,7 @@ chmod 600 "$HOME/.ssh/authorized_keys"
 "~/.bash_profile/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
 "~/.bashrc/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
 "~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
-"~/.ssh/authorized_keys/keys" = { line = '''
+"~/.ssh/authorized_keys/keys" = { block = '''
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF3dWyvtI/YIPO2DnZ+AxOzq9vse4HVagFU6kFAT+U8h
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICVDlWNebfNw0RrPA0qgKKofPcA21nWsjmh+jwCoBnpr
 ''' }
