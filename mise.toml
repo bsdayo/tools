@@ -41,6 +41,11 @@ RUSTC_WRAPPER = "sccache"
 [shell_alias]
 ls = 'eza -l --group-directories-first'
 
+[dotfiles]
+"~/.bash_profile/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
+"~/.bashrc/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
+"~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
+
 [bootstrap.mise_shell_activate]
 bash = true
 zsh = true
