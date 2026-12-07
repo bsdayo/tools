@@ -42,6 +42,7 @@ RUSTC_WRAPPER = "sccache"
 ls = 'eza -l --group-directories-first'
 
 [dotfiles]
+"~/.bash_profile/profile" = { line = '[ -f ~/.profile ] && . ~/.profile', position = "prepend" }
 "~/.bash_profile/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
 "~/.bashrc/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
 "~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
