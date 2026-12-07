@@ -41,15 +41,27 @@ RUSTC_WRAPPER = "sccache"
 [shell_alias]
 ls = 'eza -l --group-directories-first'
 
+[bootstrap.mise_shell_activate]
+bash = true
+zsh = true
+
+[bootstrap.hooks.pre-dotfiles]
+run = '''
+mkdir -p "$HOME/.ssh"
+chmod 700 "$HOME/.ssh"
+touch "$HOME/.ssh/authorized_keys"
+chmod 600 "$HOME/.ssh/authorized_keys"
+'''
+
 [dotfiles]
 "~/.bash_profile/profile" = { line = '[ -f ~/.profile ] && . ~/.profile', position = "prepend" }
 "~/.bash_profile/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
 "~/.bashrc/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
 "~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
-
-[bootstrap.mise_shell_activate]
-bash = true
-zsh = true
+"~/.ssh/authorized_keys/keys" = { line = '''
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF3dWyvtI/YIPO2DnZ+AxOzq9vse4HVagFU6kFAT+U8h
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICVDlWNebfNw0RrPA0qgKKofPcA21nWsjmh+jwCoBnpr
+''' }
 
 [settings]
 all_compile = false
