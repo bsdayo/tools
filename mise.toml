@@ -42,26 +42,21 @@ RUSTC_WRAPPER = "sccache"
 ls = 'eza -l --group-directories-first'
 
 [bootstrap.mise_shell_activate]
-bash = true
 zsh = true
 
-[bootstrap.hooks.pre-dotfiles]
-run = '''
-mkdir -p "$HOME/.ssh"
-chmod 700 "$HOME/.ssh"
-touch "$HOME/.ssh/authorized_keys"
-chmod 600 "$HOME/.ssh/authorized_keys"
-'''
+[bootstrap.user]
+login_shell = "zsh"
 
 [dotfiles]
-"~/.bash_profile/profile" = { line = '[ -f ~/.profile ] && . ~/.profile', position = "prepend" }
-"~/.bash_profile/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
-"~/.bashrc/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
-"~/.zshenv/local-bin" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
-"~/.ssh/authorized_keys/keys" = { block = '''
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIF3dWyvtI/YIPO2DnZ+AxOzq9vse4HVagFU6kFAT+U8h
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICVDlWNebfNw0RrPA0qgKKofPcA21nWsjmh+jwCoBnpr
-''' }
+"~/.zshenv/path" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
+
+"~/.ssh" = { permissions = "0700" }
+"~/.ssh/authorized_keys" = { source = "dotfiles/ssh/authorized_keys" }
+
+"~/.config/btop/themes/catppuccin_mocha.theme" = { source = "dotfiles/btop/catppuccin_mocha.theme" }
+"~/.config/btop/btop.conf" = { source = "dotfiles/btop/btop.conf" }
+"~/.config/helix/config.toml" = { source = "dotfiles/helix/config.toml" }
+"~/.config/zellij/config.kdl" = { source = "dotfiles/zellij/config.kdl" }
 
 [settings]
 all_compile = false
