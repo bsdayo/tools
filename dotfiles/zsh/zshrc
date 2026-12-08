@@ -4,6 +4,7 @@ SAVEHIST=10000
 
 eval "$(mise activate zsh)"
 eval "$(starship init zsh)"
+eval "$(fzf --zsh)"
 
 source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
