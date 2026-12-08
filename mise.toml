@@ -42,9 +42,6 @@ promtool = "latest"
 RUSTC_WRAPPER = "sccache"
 FZF_DEFAULT_OPTS_FILE = "{{env.HOME}}/.config/fzf/fzfrc"
 
-[shell_alias]
-ls = "eza -l --group-directories-first"
-
 [bootstrap.packages]
 "apt:zsh" = "latest"
 "apt:zsh-autosuggestions" = "latest"
