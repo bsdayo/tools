@@ -1,64 +1,75 @@
 [tools]
-uv = "latest"
 python = "3.14"
+uv = "latest"
 rust = "latest"
 cargo-binstall = "latest"
 sccache = "latest"
 typst = "latest"
 sqlite = "latest"
 
-helix = "latest"
+starship = "latest"
 zellij = "latest"
+helix = "latest"
+
 zoxide = "latest"
-fzf = "latest"
-fd = "latest"
 eza = "latest"
+fd = "latest"
 ripgrep = "latest"
+fzf = "latest"
 bat = "latest"
-yq = "latest"
-jq = "latest"
 jc = "latest"
-just = "latest"
-doggo = "latest"
-btop = "latest"
-fastfetch = "latest"
-hyperfine = "latest"
-tokei = "latest"
+jq = "latest"
+yq = "latest"
 "aqua:YS-L/csvlens" = "latest"
 "aqua:bensadeh/tailspin" = "latest"
 
+just = "latest"
+tokei = "latest"
+hyperfine = "latest"
+
+doggo = "latest"
+fastfetch = "latest"
+btop = "latest"
+
 gh = "latest"
 caddy = "latest"
+mitmproxy = "latest"
 rclone = "latest"
 restic = "latest"
-mitmproxy = "latest"
 promtool = "latest"
 "github:prometheus/node_exporter" = "latest"
 
 [env]
 RUSTC_WRAPPER = "sccache"
+FZF_DEFAULT_OPTS_FILE = "{{env.HOME}}/.config/fzf/fzfrc"
 
 [shell_alias]
 ls = "eza -l --group-directories-first"
 
 [bootstrap.packages]
 "apt:zsh" = "latest"
+"apt:zsh-autosuggestions" = "latest"
+"apt:zsh-syntax-highlighting" = "latest"
 
 [bootstrap.mise_shell_activate]
-zsh = true
+zprofile = true
 
 [bootstrap.user]
 login_shell = "zsh"
 
 [dotfiles]
-"~/.zshenv/path" = { line = 'export PATH="$HOME/.local/bin:$PATH"', position = "prepend" }
+"~/.zshenv" = { source = "dotfiles/zsh/zshenv" }
+"~/.zshrc" = { source = "dotfiles/zsh/zshrc" }
 
 "~/.ssh" = { permissions = "0700" }
 "~/.ssh/authorized_keys" = { source = "dotfiles/ssh/authorized_keys" }
 
+"~/.config/bat/config" = { source = "dotfiles/bat/config" }
 "~/.config/btop/themes/catppuccin_mocha.theme" = { source = "dotfiles/btop/catppuccin_mocha.theme" }
 "~/.config/btop/btop.conf" = { source = "dotfiles/btop/btop.conf" }
+"~/.config/fzf/fzfrc" = { source = "dotfiles/fzf/fzfrc" }
 "~/.config/helix/config.toml" = { source = "dotfiles/helix/config.toml" }
+"~/.config/starship.toml" = { source = "dotfiles/starship/starship.toml" }
 "~/.config/zellij/config.kdl" = { source = "dotfiles/zellij/config.kdl" }
 
 [settings]
