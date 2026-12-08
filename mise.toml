@@ -1,37 +1,37 @@
 [tools]
-uv = 'latest'
-python = '3.14'
-rust = 'latest'
-cargo-binstall = 'latest'
-sccache = 'latest'
-typst = 'latest'
-sqlite = 'latest'
+uv = "latest"
+python = "3.14"
+rust = "latest"
+cargo-binstall = "latest"
+sccache = "latest"
+typst = "latest"
+sqlite = "latest"
 
-helix = 'latest'
-zellij = 'latest'
-zoxide = 'latest'
-fzf = 'latest'
-fd = 'latest'
-eza = 'latest'
-ripgrep = 'latest'
-bat = 'latest'
-yq = 'latest'
-jq = 'latest'
-jc = 'latest'
-just = 'latest'
-doggo = 'latest'
-btop = 'latest'
-fastfetch = 'latest'
-hyperfine = 'latest'
-tokei = 'latest'
-'aqua:YS-L/csvlens' = 'latest'
-'aqua:bensadeh/tailspin' = 'latest'
+helix = "latest"
+zellij = "latest"
+zoxide = "latest"
+fzf = "latest"
+fd = "latest"
+eza = "latest"
+ripgrep = "latest"
+bat = "latest"
+yq = "latest"
+jq = "latest"
+jc = "latest"
+just = "latest"
+doggo = "latest"
+btop = "latest"
+fastfetch = "latest"
+hyperfine = "latest"
+tokei = "latest"
+"aqua:YS-L/csvlens" = "latest"
+"aqua:bensadeh/tailspin" = "latest"
 
-gh = 'latest'
-caddy = 'latest'
-rclone = 'latest'
-restic = 'latest'
-mitmproxy = 'latest'
+gh = "latest"
+caddy = "latest"
+rclone = "latest"
+restic = "latest"
+mitmproxy = "latest"
 promtool = "latest"
 "github:prometheus/node_exporter" = "latest"
 
@@ -39,7 +39,10 @@ promtool = "latest"
 RUSTC_WRAPPER = "sccache"
 
 [shell_alias]
-ls = 'eza -l --group-directories-first'
+ls = "eza -l --group-directories-first"
+
+[bootstrap.packages]
+"apt:zsh" = "latest"
 
 [bootstrap.mise_shell_activate]
 zsh = true
