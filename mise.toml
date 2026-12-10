@@ -40,21 +40,21 @@ promtool = "latest"
 
 [env]
 RUSTC_WRAPPER = "sccache"
-FZF_DEFAULT_OPTS_FILE = "{{env.HOME}}/.config/fzf/fzfrc"
 
 [bootstrap.packages]
 "apt:zsh" = "latest"
-"apt:zsh-autosuggestions" = "latest"
-"apt:zsh-syntax-highlighting" = "latest"
 
-[bootstrap.mise_shell_activate]
-zprofile = true
+[bootstrap.repos]
+"~/.local/share/zsh/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab.git", depth = 1 }
+"~/.local/share/zsh/zsh-autosuggestions" = { url = "https://github.com/zsh-users/zsh-autosuggestions.git", depth = 1 }
+"~/.local/share/zsh/zsh-syntax-highlighting" = { url = "https://github.com/zsh-users/zsh-syntax-highlighting.git", depth = 1 }
 
 [bootstrap.user]
 login_shell = "zsh"
 
 [dotfiles]
 "~/.zshenv" = { source = "dotfiles/zsh/zshenv" }
+"~/.zprofile" = { source = "dotfiles/zsh/zprofile" }
 "~/.zshrc" = { source = "dotfiles/zsh/zshrc" }
 
 "~/.ssh" = { permissions = "0700" }
@@ -63,10 +63,6 @@ login_shell = "zsh"
 "~/.config/bat/config" = { source = "dotfiles/bat/config" }
 "~/.config/btop/themes/catppuccin_mocha.theme" = { source = "dotfiles/btop/catppuccin_mocha.theme" }
 "~/.config/btop/btop.conf" = { source = "dotfiles/btop/btop.conf" }
-"~/.config/fzf/fzfrc" = { source = "dotfiles/fzf/fzfrc" }
 "~/.config/helix/config.toml" = { source = "dotfiles/helix/config.toml" }
 "~/.config/starship.toml" = { source = "dotfiles/starship/starship.toml" }
 "~/.config/zellij/config.kdl" = { source = "dotfiles/zellij/config.kdl" }
-
-[settings]
-all_compile = false
