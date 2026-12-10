@@ -1,5 +1,5 @@
 [tools]
-python = "3.14"
+python = ["3.12", "3.14"]
 uv = "latest"
 rust = "latest"
 cargo-binstall = "latest"
@@ -43,6 +43,7 @@ RUSTC_WRAPPER = "sccache"
 
 [bootstrap.packages]
 "apt:zsh" = "latest"
+"apt:build-essential" = "latest"
 
 [bootstrap.repos]
 "~/.local/share/zsh/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab.git", depth = 1 }
