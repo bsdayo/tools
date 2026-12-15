@@ -1,17 +1,13 @@
 [tools]
-python = ["3.12", "3.14"]
-uv = "latest"
-rust = "latest"
-cargo-binstall = "latest"
-sccache = "latest"
-node = "26"
-pnpm = "latest"
-typst = "latest"
-sqlite = "latest"
-
 starship = "latest"
 zellij = "latest"
 helix = "latest"
+fastfetch = "latest"
+btop = "latest"
+
+uv = "latest"
+sqlite = "latest"
+just = "latest"
 
 eza = "latest"
 fd = "latest"
@@ -21,31 +17,13 @@ bat = "latest"
 jc = "latest"
 jq = "latest"
 yq = "latest"
+fx = "latest"
+dust = "latest"
 "aqua:YS-L/csvlens" = "latest"
 "aqua:bensadeh/tailspin" = "latest"
 
-just = "latest"
-tokei = "latest"
-hyperfine = "latest"
-
-doggo = "latest"
-fastfetch = "latest"
-btop = "latest"
-
-gh = "latest"
-caddy = "latest"
-mitmproxy = "latest"
-rclone = "latest"
-restic = "latest"
-promtool = "latest"
-"github:prometheus/node_exporter" = "latest"
-
-[env]
-RUSTC_WRAPPER = "sccache"
-
 [bootstrap.packages]
 "apt:zsh" = "latest"
-"apt:build-essential" = "latest"
 
 [bootstrap.repos]
 "~/.local/share/zsh/fzf-tab" = { url = "https://github.com/Aloxaf/fzf-tab.git", depth = 1 }
