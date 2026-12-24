@@ -38,9 +38,6 @@ login_shell = "zsh"
 "~/.zprofile" = { source = "dotfiles/zsh/zprofile" }
 "~/.zshrc" = { source = "dotfiles/zsh/zshrc" }
 
-"~/.ssh" = { permissions = "0700" }
-"~/.ssh/authorized_keys" = { source = "dotfiles/ssh/authorized_keys" }
-
 "~/.config/bat/config" = { source = "dotfiles/bat/config" }
 "~/.config/btop/themes/catppuccin_mocha.theme" = { source = "dotfiles/btop/catppuccin_mocha.theme" }
 "~/.config/btop/btop.conf" = { source = "dotfiles/btop/btop.conf" }
