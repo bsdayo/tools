@@ -1,3 +1,10 @@
+[bootstrap.hooks.pre-dotfiles]
+run = '''
+mkdir -p "$HOME/.ssh"
+chmod 700 "$HOME/.ssh"
+touch "$HOME/.ssh/authorized_keys"
+chmod 600 "$HOME/.ssh/authorized_keys"
+'''
+
 [dotfiles]
-"~/.ssh" = { permissions = "0700" }
-"~/.ssh/authorized_keys" = { source = "dotfiles/ssh/authorized_keys" }
+"~/.ssh/authorized_keys/keys" = { source = "dotfiles/ssh/authorized_keys", comment = "#" }
