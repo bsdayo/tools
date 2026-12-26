@@ -1,2 +1,4 @@
+*.local.toml
+
 .DS_Store
 ._*

@@ -44,6 +44,6 @@ login_shell = "zsh"
 "~/.config/starship.toml" = { source = "dotfiles/starship/starship.toml" }
 
 [settings.write_targets]
-tools = "mise.local.toml"
-dotfiles = "mise.local.toml"
-packages = "mise.local.toml"
+tools = "~/.config/mise/mise.local.toml"
+dotfiles = "~/.config/mise/mise.local.toml"
+packages = "~/.config/mise/mise.local.toml"
