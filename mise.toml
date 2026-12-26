@@ -1,6 +1,5 @@
 [tools]
 starship = "latest"
-zellij = "latest"
 helix = "latest"
 fastfetch = "latest"
 btop = "latest"
@@ -43,4 +42,8 @@ login_shell = "zsh"
 "~/.config/btop/btop.conf" = { source = "dotfiles/btop/btop.conf" }
 "~/.config/helix/config.toml" = { source = "dotfiles/helix/config.toml" }
 "~/.config/starship.toml" = { source = "dotfiles/starship/starship.toml" }
-"~/.config/zellij/config.kdl" = { source = "dotfiles/zellij/config.kdl" }
+
+[settings.write_targets]
+tools = "mise.local.toml"
+dotfiles = "mise.local.toml"
+packages = "mise.local.toml"
