@@ -1,5 +1,6 @@
 [tools]
 starship = "latest"
+zellij = "latest"
 helix = "latest"
 fastfetch = "latest"
 btop = "latest"
@@ -33,15 +34,17 @@ dust = "latest"
 login_shell = "zsh"
 
 [dotfiles]
-"~/.zshenv" = { source = "dotfiles/zsh/zshenv" }
-"~/.zprofile" = { source = "dotfiles/zsh/zprofile" }
-"~/.zshrc" = { source = "dotfiles/zsh/zshrc" }
+"~/.zshenv/base" = { source = "dotfiles/zsh/zshenv", comment = "#" }
+"~/.zprofile/base" = { source = "dotfiles/zsh/zprofile", comment = "#" }
+"~/.zshrc/base" = { source = "dotfiles/zsh/zshrc", comment = "#" }
 
-"~/.config/bat/config" = { source = "dotfiles/bat/config" }
+"~/.config/bat/config/base" = { source = "dotfiles/bat/config", comment = "#" }
+"~/.config/btop/btop.conf/base" = { source = "dotfiles/btop/btop.conf", merge = "missing", format = "ini" }
+"~/.config/helix/config.toml/base" = { source = "dotfiles/helix/config.toml", merge = "missing" }
+"~/.config/starship.toml/base" = { source = "dotfiles/starship/starship.toml", merge = "missing" }
+"~/.config/zellij/config.kdl/base" = { source = "dotfiles/zellij/config.kdl", comment = "//" }
+
 "~/.config/btop/themes/catppuccin_mocha.theme" = { source = "dotfiles/btop/catppuccin_mocha.theme" }
-"~/.config/btop/btop.conf" = { source = "dotfiles/btop/btop.conf" }
-"~/.config/helix/config.toml" = { source = "dotfiles/helix/config.toml" }
-"~/.config/starship.toml" = { source = "dotfiles/starship/starship.toml" }
 
 [settings.write_targets]
 tools = "~/.config/mise/mise.local.toml"
