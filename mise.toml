@@ -4,6 +4,7 @@ zellij = "latest"
 helix = "latest"
 fastfetch = "latest"
 btop = "latest"
+"aqua:herdrdev/herdr-core" = "latest"
 
 uv = "latest"
 sqlite = "latest"
